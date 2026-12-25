@@ -35,10 +35,10 @@ namespace shop_management_system_api.Repositories
         {
             Manager? manager = await _shopContext.Managers.FindAsync(id);
 
-            return manager;
+            return manager ?? throw new KeyNotFoundException("Manager not found");
         }
 
-        public async Task<Manager> RemoveManagerById(int id)
+        public async Task<Manager?> RemoveManagerById(int id)
         {
             Manager? manager = await _shopContext.Managers.FindAsync(id);
 

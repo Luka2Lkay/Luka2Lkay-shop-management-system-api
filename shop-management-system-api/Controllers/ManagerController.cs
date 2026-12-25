@@ -57,7 +57,7 @@ namespace shop_management_system_api.Controllers
         public async Task<ActionResult<Manager>> RemoveManagerById(int id)
         {
 
-            Manager manager = await _managerService.RemoveManagerById(id);
+            Manager? manager = await _managerService.RemoveManagerById(id);
 
             if (manager == null) {
 

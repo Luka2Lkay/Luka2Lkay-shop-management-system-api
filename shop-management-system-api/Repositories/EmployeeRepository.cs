@@ -58,21 +58,22 @@ namespace shop_management_system_api.Repositories
         {
             Employee? employee = await _context.Employees.FindAsync(id);
 
-            return employee;
+            return employee ?? throw new KeyNotFoundException("Employee not found");
         }
 
-        public async Task<Employee> RemoveEmployeeById(int id)
+        public async Task<Employee?> RemoveEmployeeById(int id)
         {
             Employee? employee = await _context.Employees.FindAsync(id);
 
-            if (employee != null)
+            if (employee == null)
             {
+                return null;
+            }
+
                 _context.Employees.Remove(employee);
                 _context.SaveChanges();
                 return employee;
-            }
 
-            return null;
         }
 
         public async Task UpdateEmployee(Employee employee)

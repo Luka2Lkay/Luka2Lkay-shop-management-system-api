@@ -95,9 +95,9 @@ namespace shop_management_system_api.Services
             return manager;
         }
 
-        public async Task<Manager> RemoveManagerById(int id)
+        public async Task<Manager?> RemoveManagerById(int id)
         {
-            return await _managerRepository.RemoveManagerById(id);
+            return await _managerRepository.RemoveManagerById(id) ?? null;
         }
 
         public async Task UpdateManager(Manager manager)

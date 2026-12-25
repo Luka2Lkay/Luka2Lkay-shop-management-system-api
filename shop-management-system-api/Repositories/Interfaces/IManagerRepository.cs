@@ -10,7 +10,7 @@ namespace shop_management_system_api.Repositories.Interfaces
 
         public Task<Manager> GetManagerById(int id);
 
-        public Task<Manager> RemoveManagerById(int id);
+        public Task<Manager?> RemoveManagerById(int id);
 
         public Task UpdateManager(Manager manager);
     }

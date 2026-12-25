@@ -74,7 +74,7 @@ namespace shop_management_system_api.Services
             return activeEmployees;
 
         }
-        public  Task<Employee> RemoveEmployeeById(int id)
+        public  Task<Employee?> RemoveEmployeeById(int id)
         {
             return  _employeeRepository.RemoveEmployeeById(id);
         }

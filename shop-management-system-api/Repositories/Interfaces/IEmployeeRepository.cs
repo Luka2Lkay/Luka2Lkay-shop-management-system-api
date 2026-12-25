@@ -11,7 +11,7 @@ namespace shop_management_system_api.Repositories.Interfaces
 
         public Task<Employee> GetEmployeeById(int id);
 
-        public Task<Employee> RemoveEmployeeById(int id);
+        public Task<Employee?> RemoveEmployeeById(int id);
 
         public Task UpdateEmployee(Employee employee);
 

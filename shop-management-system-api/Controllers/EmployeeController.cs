@@ -60,10 +60,10 @@ namespace shop_management_system_api.Controllers
 
         [HttpDelete("delete")]
 
-        public async Task<ActionResult<Employee>> RemoveEmpoyeById (int id)
+        public async Task<ActionResult<Employee?>> RemoveEmpoyeById (int id)
         {
 
-            Employee employee = await _employeeService.RemoveEmployeeById(id);
+            Employee? employee = await _employeeService.RemoveEmployeeById(id);
 
             if (employee == null) {
 
