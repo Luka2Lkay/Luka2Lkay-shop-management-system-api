@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "OEK4ISabLyM=",
+  "dgSpecHash": "F3nFuRjxz9U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\shop-management-system-api.csproj",
+  "projectFilePath": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\ShopManagement-api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Luka\\.nuget\\packages\\humanizer.core\\3.0.10\\humanizer.core.3.0.10.nupkg.sha512",
     "C:\\Users\\Luka\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.1\\microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",

@@ -2670,9 +2670,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\shop-management-system-api.csproj",
-      "projectName": "shop-management-system-api",
-      "projectPath": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\shop-management-system-api.csproj",
+      "projectUniqueName": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\ShopManagement-api.csproj",
+      "projectName": "ShopManagement-api",
+      "projectPath": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\ShopManagement-api.csproj",
       "packagesPath": "C:\\Users\\Luka\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Luka\\Documents\\projects\\Luka2Lkay-shop-management-system-api\\shop-management-system-api\\obj\\",
       "projectStyle": "PackageReference",
