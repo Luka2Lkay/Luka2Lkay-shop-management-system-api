@@ -3,9 +3,9 @@ using shop_management_system_api.Models;
 
 namespace shop_management_system_api.Data
 {
-    public class MyShopContext : DbContext
+    public class ShopManagementContext : DbContext
     {
-       public MyShopContext(DbContextOptions options) : base(options) { 
+       public ShopManagementContext(DbContextOptions options) : base(options) { 
 
         }
 

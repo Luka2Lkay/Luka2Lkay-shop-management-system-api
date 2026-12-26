@@ -10,9 +10,9 @@ namespace shop_management_system_api.Repositories
     public class EmployeeRepository : IEmployeeRepository
     {
 
-        private readonly MyShopContext _context;
+        private readonly ShopManagementContext _context;
 
-        public EmployeeRepository(MyShopContext context)
+        public EmployeeRepository(ShopManagementContext context)
         {
             _context = context;
         }
@@ -42,7 +42,7 @@ namespace shop_management_system_api.Repositories
             }
 
             _context.Employees.Add(newEmployee);
-            _context.SaveChanges();
+            await _context.SaveChangesAsync();
 
             return employee;
         }
@@ -71,15 +71,15 @@ namespace shop_management_system_api.Repositories
             }
 
                 _context.Employees.Remove(employee);
-                _context.SaveChanges();
+                await _context.SaveChangesAsync();
                 return employee;
 
         }
 
-        public async Task UpdateEmployee(Employee employee)
+        public async Task UpdateEmployee(int id, Employee employee)
 
         {
-            Employee? selectedEmployee = await _context.Employees.FindAsync(employee.Id);
+            Employee? selectedEmployee = await _context.Employees.FindAsync(id);
 
             if (selectedEmployee != null)
             {

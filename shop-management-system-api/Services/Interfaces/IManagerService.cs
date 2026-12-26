@@ -10,7 +10,7 @@ namespace shop_management_system_api.Services.Interfaces
         public Task<List<Manager>> GetActiveManagers();
         public Task<Manager?> RemoveManagerById(int id);
         public Task<Manager> GetManagerById(int id);
-        public Task UpdateManager(Manager manager);
+        public Task UpdateManager(int id, Manager manager);
 
     }
 }

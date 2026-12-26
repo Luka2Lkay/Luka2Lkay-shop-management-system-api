@@ -85,9 +85,9 @@ namespace shop_management_system_api.Services
             return employee;
         }
 
-        public async Task UpdateEmployee(Employee employee)
+        public async Task UpdateEmployee(int id, Employee employee)
         {
-           await _employeeRepository.UpdateEmployee(employee);
+           await _employeeRepository.UpdateEmployee(id, employee);
         }
 
     }

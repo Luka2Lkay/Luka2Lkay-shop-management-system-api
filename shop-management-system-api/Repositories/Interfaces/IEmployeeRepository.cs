@@ -13,7 +13,7 @@ namespace shop_management_system_api.Repositories.Interfaces
 
         public Task<Employee?> RemoveEmployeeById(int id);
 
-        public Task UpdateEmployee(Employee employee);
+        public Task UpdateEmployee(int id, Employee employee);
 
     }
 }

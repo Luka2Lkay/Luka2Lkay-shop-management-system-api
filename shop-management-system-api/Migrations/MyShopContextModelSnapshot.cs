@@ -9,7 +9,7 @@ using shop_management_system_api.Data;
 
 namespace shop_management_system_api.Migrations
 {
-    [DbContext(typeof(MyShopContext))]
+    [DbContext(typeof(ShopManagementContext))]
     partial class MyShopContextModelSnapshot : ModelSnapshot
     {
         protected override void BuildModel(ModelBuilder modelBuilder)

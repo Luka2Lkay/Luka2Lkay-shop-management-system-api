@@ -12,6 +12,6 @@ namespace shop_management_system_api.Services.Interfaces
         public Task<List<Employee>> GetActiveEmployees();
         public Task<Employee?> RemoveEmployeeById(int id);
         public Task<Employee> GetEmployeeById(int id);
-        public Task UpdateEmployee(Employee employee);
+        public Task UpdateEmployee(int id, Employee employee);
     }
 }

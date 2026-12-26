@@ -10,7 +10,7 @@ using shop_management_system_api.Data;
 
 namespace shop_management_system_api.Migrations
 {
-    [DbContext(typeof(MyShopContext))]
+    [DbContext(typeof(ShopManagementContext))]
     [Migration("20240612143358_Initial")]
     partial class Initial
     {

@@ -8,9 +8,9 @@ namespace shop_management_system_api.Repositories
     public class ManagerRepository : IManagerRepository
     {
 
-        private readonly MyShopContext _shopContext;
+        private readonly ShopManagementContext _shopContext;
 
-        public ManagerRepository(MyShopContext shopContext)
+        public ManagerRepository(ShopManagementContext shopContext)
         {
             _shopContext = shopContext;
         }
@@ -48,14 +48,14 @@ namespace shop_management_system_api.Repositories
             }
 
             _shopContext.Managers.Remove(manager);
-            _shopContext.SaveChanges();
+            await _shopContext.SaveChangesAsync();
 
             return manager;
         }
 
-        public async Task UpdateManager(Manager manager)
+        public async Task UpdateManager(int id, Manager manager)
         {
-            Manager? selectedManager = await _shopContext.Managers.FindAsync(manager.Id);
+            Manager? selectedManager = await _shopContext.Managers.FindAsync(id);
 
             if (selectedManager != null) {
                 selectedManager.EmployeeNumber = manager.EmployeeNumber;

@@ -7,7 +7,7 @@ using System.Runtime.Intrinsics.X86;
 
 namespace shop_management_system_api.Controllers
 {
-    [Route("manager")]
+    [Route("api/managers")]
     [ApiController]
     public class ManagerController : ControllerBase
     {
@@ -18,7 +18,7 @@ namespace shop_management_system_api.Controllers
             _managerService = managerService;
         }
 
-        [HttpGet("all-managers")]
+        [HttpGet("")]
 
         public async Task<ActionResult<List<Manager>>> GetAll()
         {
@@ -27,7 +27,7 @@ namespace shop_management_system_api.Controllers
             return Ok(managers);
         }
 
-        [HttpPost("add")]
+        [HttpPost("")]
 
         public async Task<ActionResult<Manager>> AddManager(Manager manager)
         {
@@ -53,7 +53,7 @@ namespace shop_management_system_api.Controllers
             return Ok(managersWithEmployees);
         }
 
-        [HttpDelete("delete")]
+        [HttpDelete("")]
         public async Task<ActionResult<Manager>> RemoveManagerById(int id)
         {
 
@@ -69,10 +69,10 @@ namespace shop_management_system_api.Controllers
 
         }
 
-        [HttpPut("update")]
-        public async Task UpdateManager (Manager manager)
+        [HttpPut("{id}")]
+        public async Task UpdateManager (int id, Manager manager)
         {
-            await _managerService.UpdateManager(manager);
+            await _managerService.UpdateManager(id, manager);
         }
     }
 }

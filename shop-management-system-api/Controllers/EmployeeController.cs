@@ -7,7 +7,7 @@ using System.Runtime.CompilerServices;
 
 namespace shop_management_system_api.Controllers
 {
-    [Route("employee")]
+    [Route("api/employees")]
     [ApiController]
     public class EmployeeController : ControllerBase
     {
@@ -16,7 +16,7 @@ namespace shop_management_system_api.Controllers
             _employeeService = employeeService;
         }
 
-        [HttpGet("all-employees")]
+        [HttpGet("")]
         public async Task<ActionResult<List<Employee>>> GetAll()
         {
             List<Employee> employees = await _employeeService.GetAll();
@@ -37,7 +37,7 @@ namespace shop_management_system_api.Controllers
             return Ok(employee);
         }
 
-        [HttpGet("active-employees")]
+        [HttpGet("active")]
 
         public async Task<ActionResult<Employee>> GetActiveEmployees ()
         {
@@ -51,14 +51,14 @@ namespace shop_management_system_api.Controllers
             return Ok(employees);
         }
 
-        [HttpPut("update")]
+        [HttpPut("{id}")]
 
-        public async Task UpdateEmployee (Employee employee)
+        public async Task UpdateEmployee (int id, Employee employee)
         {
-            await _employeeService.UpdateEmployee(employee);
+            await _employeeService.UpdateEmployee(id, employee);
         }
 
-        [HttpDelete("delete")]
+        [HttpDelete("{id}")]
 
         public async Task<ActionResult<Employee?>> RemoveEmpoyeById (int id)
         {
@@ -73,7 +73,7 @@ namespace shop_management_system_api.Controllers
             return Ok(employee);
         }
 
-        [HttpPost("add")]
+        [HttpPost("")]
         public async Task<ActionResult<Employee>> AddEmployee(Employee employee)
         {
             Employee newEmployee = await _employeeService.AddEmployee(employee);

@@ -6,7 +6,6 @@ namespace shop_management_system_api.Models
     {
         [Key]
         public int Id { get; set; }
-        public int ManagerId { get; set; }
         public required string EmployeeNumber { get; set; }
         public required string FullName { get; set; }
         public required string Title { get; set; }
@@ -15,5 +14,7 @@ namespace shop_management_system_api.Models
         public required string Email { get; set; }
         public Manager? Manager { get; set; }
         public bool IsActive { get; set; } = true;
+
+        public int ManagerId { get; set; }
     }
 }
